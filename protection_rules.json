@@ -1,0 +1,625 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "name": "360 Jiagu",
+      "name_zh": "360加固",
+      "priority": 100,
+      "so": [
+        "libjiagu.so",
+        "libjiagu_art.so",
+        "libjiagu_a64.so",
+        "libjiagu_x86.so",
+        "libjiagu_x64.so",
+        "libjiagu_ls.so",
+        "libjiagu_vip.so",
+        "libprotectClass.so",
+        "libjgdtc.so",
+        "libjgdtc_a64.so",
+        "libjgdtc_x86.so",
+        "libjgdtc_x64.so"
+      ],
+      "so_regex": [
+        "^libjiagu(_[a-z0-9]+)?\\.so$",
+        "^libjgdtc(_[a-z0-9]+)?\\.so$"
+      ],
+      "paths": [
+        "assets/.appkey",
+        "assets/o0ooo000oo0o.dat",
+        "assets/libjiagu.so",
+        "assets/libjiagu_a64.so",
+        "assets/libjiagu_x86.so",
+        "assets/libjiagu_x64.so"
+      ],
+      "manifest_classes": [
+        "com.stub.StubApp",
+        "com.qihoo.util.StubApplication"
+      ],
+      "dex_strings": [
+        "Lcom/stub/StubApp;",
+        "Lcom/qihoo/util/StubApplication;"
+      ]
+    },
+    {
+      "name": "Google PairIP",
+      "name_zh": "Google加固",
+      "priority": 100,
+      "so": [
+        "libpairipcore.so"
+      ],
+      "manifest_classes": [
+        "com.pairip.application.Application"
+      ],
+      "dex_strings": [
+        "Lcom/pairip/application/Application;",
+        "Lcom/pairip/VMRunner;",
+        "Lcom/pairip/SignatureCheck;"
+      ]
+    },
+    {
+      "name": "Bangcle / SecNeo",
+      "name_zh": "梆梆加固",
+      "priority": 100,
+      "so": [
+        "libsecexe.so",
+        "libsecmain.so",
+        "libSecShell.so",
+        "libSecShell-x86.so",
+        "libDexHelper.so",
+        "libDexHelper-x86.so",
+        "libdexjni.so"
+      ],
+      "so_regex": [
+        "^libSecShell(-[a-z0-9_]+)?\\.so$",
+        "^libDexHelper(-[a-z0-9_]+)?\\.so$"
+      ],
+      "paths": [
+        "assets/bangcleplugin/container.dex",
+        "assets/secData0.jar"
+      ],
+      "manifest_classes": [
+        "com.secneo.apkwrapper.AW",
+        "com.secneo.apkwrapper.ApplicationWrapper",
+        "com.secshell.shellwrapper.ApplicationWrapper",
+        "com.secshell.secshell.WrapperProxyApplication",
+        "com.bangcle.everisk.stub.MyStubApplication"
+      ],
+      "dex_strings": [
+        "Lcom/secneo/apkwrapper/AW;",
+        "Lcom/secneo/apkwrapper/ApplicationWrapper;",
+        "Lcom/secshell/secshell/WrapperProxyApplication;",
+        "Lcom/secshell/shellwrapper/ApplicationWrapper;"
+      ]
+    },
+    {
+      "name": "Ijiami",
+      "name_zh": "爱加密",
+      "priority": 100,
+      "so": [
+        "libexec.so",
+        "libexecmain.so",
+        "libijiami.so",
+        "libijmdetect.so",
+        "libijmDataEncryption.so"
+      ],
+      "paths": [
+        "assets/ijiami.dat",
+        "assets/ijiami.ajm",
+        "assets/ijm_lib/",
+        "assets/af.bin",
+        "assets/signed.bin"
+      ],
+      "manifest_classes": [
+        "com.shell.SuperApplication",
+        "s.h.e.l.l.S"
+      ],
+      "dex_strings": [
+        "Lcom/shell/SuperApplication;",
+        "Ls/h/e/l/l/S;",
+        "Lcom/ijiami/JniHook;"
+      ]
+    },
+    {
+      "name": "Tencent Legu",
+      "name_zh": "腾讯乐固",
+      "priority": 100,
+      "so": [
+        "liblegu.so",
+        "liblegen.so",
+        "libtup.so"
+      ],
+      "so_prefix": [
+        "libshella-",
+        "libshellx-",
+        "libshell-super."
+      ],
+      "paths": [
+        "mix.dex",
+        "mixz.dex",
+        "assets/0OO00l111l1l",
+        "assets/tosversion",
+        "assets/t86"
+      ],
+      "manifest_classes": [
+        "com.tencent.StubShell.TxAppEntry",
+        "com.tencent.StubApp.StubApp"
+      ],
+      "dex_strings": [
+        "Lcom/tencent/StubShell/TxAppEntry;",
+        "Lcom/tencent/StubApp/StubApp;"
+      ]
+    },
+    {
+      "name": "Tencent YuAnQuan",
+      "name_zh": "腾讯御安全",
+      "priority": 98,
+      "so": [
+        "libBugly-yaq.so",
+        "libtosprotection.so",
+        "libtosprotection.x86.so",
+        "libtosprotection.armeabi.so",
+        "libtosprotection.armeabi-v7a.so"
+      ],
+      "paths": [
+        "assets/tosprotection/"
+      ]
+    },
+    {
+      "name": "Baidu Protect",
+      "name_zh": "百度加固",
+      "priority": 98,
+      "so": [
+        "libbaiduprotect.so",
+        "libbaiduprotect_art.so",
+        "libbaiduprotect_x86.so",
+        "libbaiduprotect_x64.so"
+      ],
+      "so_prefix": [
+        "libbaiduprotect"
+      ],
+      "paths": [
+        "assets/baiduprotect.jar",
+        "assets/baiduprotect1.jar"
+      ],
+      "manifest_classes": [
+        "com.baidu.protect.StubApplication"
+      ],
+      "dex_strings": [
+        "Lcom/baidu/protect/StubApplication;"
+      ]
+    },
+    {
+      "name": "AliProtect",
+      "name_zh": "阿里聚安全",
+      "priority": 98,
+      "so": [
+        "libmobisec.so",
+        "libmobisecy.so",
+        "libdemolish.so",
+        "libdemolishdata.so",
+        "libfakejni.so"
+      ],
+      "paths": [
+        "assets/aliprotect.dat"
+      ],
+      "manifest_classes": [
+        "com.ali.mobisecenhance.StubApplication",
+        "com.ali.fix.FixApplication"
+      ],
+      "dex_strings": [
+        "Lcom/ali/mobisecenhance/StubApplication;"
+      ]
+    },
+    {
+      "name": "NetEase Yidun",
+      "name_zh": "网易易盾",
+      "priority": 98,
+      "so": [
+        "libnesec.so",
+        "libnshelper.so"
+      ],
+      "paths": [
+        "assets/ned.dat",
+        "assets/neyidun"
+      ],
+      "manifest_classes": [
+        "com.netease.nis.wrapper.MyApplication"
+      ],
+      "dex_strings": [
+        "Lcom/netease/nis/wrapper/Entry;",
+        "Lcom/netease/nis/wrapper/MyApplication;"
+      ]
+    },
+    {
+      "name": "NetEase HTProtect",
+      "name_zh": "网易易盾 HTProtect",
+      "priority": 90,
+      "so": [
+        "libhtprotect.so",
+        "libhtp.so"
+      ]
+    },
+    {
+      "name": "Naga",
+      "name_zh": "娜迦加固",
+      "priority": 95,
+      "so": [
+        "libchaosvmp.so",
+        "libddog.so",
+        "libfdog.so",
+        "libedog.so",
+        "libvdog.so",
+        "libnaga.so",
+        "libnagac.so"
+      ]
+    },
+    {
+      "name": "Kiwi Security",
+      "name_zh": "几维安全",
+      "priority": 95,
+      "so": [
+        "libkwscmm.so",
+        "libkwscr.so",
+        "libkwslinker.so",
+        "libkwprotect.so",
+        "libkdp.so"
+      ],
+      "paths": [
+        "assets/kiwi/"
+      ]
+    },
+    {
+      "name": "DingXiang",
+      "name_zh": "顶象科技",
+      "priority": 95,
+      "so": [
+        "libx3g.so",
+        "libdxbase.so",
+        "libdx_sec.so",
+        "libdx_risk.so"
+      ],
+      "dex_strings": [
+        "Lcom/dingxiang/mobile/"
+      ]
+    },
+    {
+      "name": "NQ Shield",
+      "name_zh": "网秦加固",
+      "priority": 95,
+      "so": [
+        "libnqshield.so",
+        "libnqshieldx86.so"
+      ],
+      "dex_strings": [
+        "Lcom/nqshield/"
+      ]
+    },
+    {
+      "name": "PayEgis / TongFuDun",
+      "name_zh": "通付盾加固",
+      "priority": 95,
+      "so": [
+        "libegis.so",
+        "libegisboot.so",
+        "libegismain.so",
+        "libNSaferOnly.so",
+        "libegis_sec.so"
+      ]
+    },
+    {
+      "name": "Shanda Security",
+      "name_zh": "盛大加固",
+      "priority": 90,
+      "so": [
+        "libapssec.so"
+      ]
+    },
+    {
+      "name": "Mogosec",
+      "name_zh": "默安科技",
+      "priority": 92,
+      "so": [
+        "libmogosec.so",
+        "libmogosec_dex.so",
+        "libmogosec_sodecrypt.so",
+        "libmogosecurity.so"
+      ]
+    },
+    {
+      "name": "Virbox Protector",
+      "name_zh": "深思数盾",
+      "priority": 95,
+      "so": [
+        "libsense_protect.so",
+        "libvirbox.so",
+        "libvmp.so",
+        "libslm_runtime.so"
+      ],
+      "paths": [
+        "assets/virbox/"
+      ]
+    },
+    {
+      "name": "ARM Protector",
+      "name_zh": "ARM加固",
+      "priority": 92,
+      "so": [
+        "libarm.so",
+        "libarm_sec.so",
+        "libarm64_sec.so",
+        "libarmp.so",
+        "libarmprotect.so",
+        "libarmpro.so"
+      ],
+      "dex_strings": [
+        "Lcom/arm/protector/"
+      ]
+    },
+    {
+      "name": "DexProtector (Licel)",
+      "priority": 98,
+      "so": [
+        "libdexprotector.so",
+        "libdpboot.so"
+      ],
+      "paths": [
+        "assets/dp.arm-v7.so.dat",
+        "assets/dp.arm-v8.so.dat",
+        "assets/dp.x86.so.dat",
+        "assets/dp.mp3",
+        "META-INF/dexprotector"
+      ]
+    },
+    {
+      "name": "DexGuard",
+      "priority": 96,
+      "so": [
+        "libdexguard.so"
+      ],
+      "paths": [
+        "assets/dexguard/"
+      ],
+      "dex_strings": [
+        "Lcom/guardsquare/dexguard/"
+      ]
+    },
+    {
+      "name": "Promon SHIELD",
+      "priority": 98,
+      "so": [
+        "libshield.so",
+        "libpromonshield.so"
+      ],
+      "paths": [
+        "assets/shield.dat"
+      ],
+      "dex_strings": [
+        "Lno/promon/shield/"
+      ]
+    },
+    {
+      "name": "AppSealing",
+      "priority": 96,
+      "so": [
+        "libcovault-appsec.so",
+        "libappsealing.so"
+      ],
+      "paths": [
+        "assets/AppSealing/"
+      ],
+      "dex_strings": [
+        "Lcom/inka/appsealing/"
+      ]
+    },
+    {
+      "name": "LIAPP",
+      "priority": 96,
+      "so": [
+        "libliapp.so",
+        "libLIAPP.so"
+      ],
+      "paths": [
+        "assets/LIAPP.ini",
+        "assets/liapp.ini"
+      ],
+      "dex_strings": [
+        "Lcom/lockincomp/liapp/"
+      ]
+    },
+    {
+      "name": "AppGuard",
+      "priority": 96,
+      "so": [
+        "libappguard.so",
+        "libnprotect.so",
+        "libnhnappguard.so"
+      ],
+      "paths": [
+        "assets/appguard/"
+      ],
+      "manifest_classes": [
+        "com.inca.security.Proxy.AppGuardProxyApplication"
+      ],
+      "dex_strings": [
+        "Lcom/nhnent/appguard/",
+        "Lcom/inca/security/"
+      ]
+    },
+    {
+      "name": "AppSolid",
+      "priority": 95,
+      "so": [
+        "libappsolid.so",
+        "libseworks.so"
+      ],
+      "paths": [
+        "assets/appsolid/"
+      ]
+    },
+    {
+      "name": "Arxan / Digital.ai",
+      "priority": 95,
+      "so": [
+        "libarxan.so",
+        "libensureit.so"
+      ],
+      "dex_strings": [
+        "Lcom/arxan/"
+      ]
+    },
+    {
+      "name": "Appdome",
+      "priority": 95,
+      "so": [
+        "libappdome.so"
+      ],
+      "dex_strings": [
+        "Lcom/appdome/"
+      ]
+    },
+    {
+      "name": "SecIron",
+      "priority": 92,
+      "so": [
+        "libseciron.so",
+        "libiron.so"
+      ],
+      "dex_strings": [
+        "Lcom/seciron/"
+      ]
+    },
+    {
+      "name": "Zimperium zDefend",
+      "priority": 90,
+      "so": [
+        "libzdefend.so",
+        "libzshield.so"
+      ],
+      "dex_strings": [
+        "Lcom/zimperium/"
+      ]
+    },
+    {
+      "name": "Talsec freeRASP",
+      "priority": 85,
+      "so": [
+        "libfreerasp.so"
+      ],
+      "dex_strings": [
+        "Lcom/aheaditec/talsec_security/"
+      ]
+    },
+    {
+      "name": "Approov",
+      "priority": 85,
+      "so": [
+        "libapproov.so"
+      ],
+      "dex_strings": [
+        "Lio/approov/"
+      ]
+    },
+    {
+      "name": "Tencent ACE / MTP",
+      "name_zh": "腾讯 ACE / MTP",
+      "priority": 88,
+      "so": [
+        "libtersafe.so",
+        "libtersafe2.so",
+        "libanogs.so",
+        "libanort.so"
+      ]
+    },
+    {
+      "name": "DPT-Shell",
+      "priority": 94,
+      "so": [
+        "libdpt.so"
+      ],
+      "paths": [
+        "assets/OoooooOooo"
+      ],
+      "manifest_classes": [
+        "com.luoyesiqiu.shell.ProxyApplication"
+      ],
+      "dex_strings": [
+        "Lcom/luoyesiqiu/shell/ProxyApplication;"
+      ]
+    },
+    {
+      "name": "NMMP (Dex2C)",
+      "priority": 92,
+      "so": [
+        "libnmmp.so"
+      ],
+      "dex_strings": [
+        "Lcom/nmmedit/protect/NativeUtil;"
+      ]
+    },
+    {
+      "name": "ApkProtect",
+      "priority": 92,
+      "so": [
+        "libapkprotect.so",
+        "libapkprotect2.so",
+        "libapkprotect3.so"
+      ]
+    },
+    {
+      "name": "Medusah",
+      "priority": 92,
+      "so": [
+        "libmedusah.so",
+        "libmd.so"
+      ]
+    },
+    {
+      "name": "Huawei AppProtect",
+      "name_zh": "华为应用加固",
+      "priority": 90,
+      "so": [
+        "libhwsec.so",
+        "libhwprotect.so"
+      ],
+      "dex_strings": [
+        "Lcom/huawei/appprotect/"
+      ]
+    },
+    {
+      "name": "Rising Protect",
+      "name_zh": "瑞星加固",
+      "priority": 90,
+      "so": [
+        "librsprotect.so",
+        "librssec.so"
+      ]
+    },
+    {
+      "name": "V-Key",
+      "priority": 88,
+      "so": [
+        "libvkey.so",
+        "libvkeygeneric.so"
+      ]
+    },
+    {
+      "name": "ByteDance Sec",
+      "name_zh": "字节跳动安全",
+      "priority": 85,
+      "so": [
+        "libttsec.so",
+        "libvolc_sec.so"
+      ]
+    },
+    {
+      "name": "DexShield",
+      "priority": 88,
+      "so": [
+        "libdexshield.so"
+      ],
+      "dex_strings": [
+        "Lcom/dexshield/"
+      ]
+    }
+  ]
+}
